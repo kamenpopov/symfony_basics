@@ -1,0 +1,7 @@
+{% extends 'base.html.twig' %}
+{% block body %}
+    {% for message in app.flashes('notice') %}
+        {{ message }}
+    {% endfor %}
+    {{ task.task }} -- {{ task.dueDate|date('Y-m-d') }}
+{% endblock %}
